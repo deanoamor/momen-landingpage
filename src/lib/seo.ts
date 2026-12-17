@@ -64,8 +64,8 @@ export const SEO: Record<'front' | 'personal' | 'business' | 'hubungi' | 'tnc' |
     title: 'Momen Business | Semua Transaksi Bisnis dalam Satu Tempat',
     description:
       'Kelola pembayaran, penagihan, dan tim dalam satu platform. Terima, kelola, dan kirim dana bisnis dari satu dashboard.',
-    alternates: { canonical: '/business' },
-    openGraph: { ...base.openGraph, url: '/business', title: 'Momen Business | Semua Transaksi Bisnis dalam Satu Tempat', images: [{ url: '/img/business-dashboard.png' }] },
+    alternates: { canonical: '/' },
+    openGraph: { ...base.openGraph, url: '/', title: 'Momen Business | Semua Transaksi Bisnis dalam Satu Tempat', images: [{ url: '/img/business-dashboard.png' }] },
     twitter: base.twitter,
   },
 }
@@ -93,5 +93,5 @@ export const ORG = {
   name: 'momen.',
   url: SITE_URL,
   logo: `${SITE_URL}/icon.png`,
-  description: 'Platform solusi keuangan untuk karyawan dan bisnis.',
+  description: 'Platform solusi keuangan untuk bisnis.',
 }

@@ -2,29 +2,33 @@ import type { Metadata } from 'next'
 import SiteHeader from '@/components/SiteHeader'
 import JsonLd from '@/components/JsonLd'
 import Reveal from '@/components/Reveal'
-import Hero from '@/components/front/Hero'
-import Mengapa from '@/components/front/Mengapa'
-import Personal from '@/components/front/Personal'
-import Business from '@/components/front/Business'
-import Faq from '@/components/front/Faq'
-import Tail from '@/components/front/Tail'
+import Hero from '@/components/business/Hero'
+import Fitur from '@/components/business/Fitur'
+import Payment from '@/components/business/Payment'
+import Api from '@/components/business/Api'
+import Solusi from '@/components/business/Solusi'
+import Faq from '@/components/business/Faq'
+import Cta from '@/components/business/Cta'
+import Footer from '@/components/business/Footer'
 import { SEO, FAQ } from '@/lib/seo'
 
-export const metadata: Metadata = SEO.front
+export const metadata: Metadata = SEO.business
 
 export default function Page() {
   return (
     <div style={{ position: 'relative' }}>
-      <SiteHeader variant="front" />
+      <SiteHeader variant="business" />
       <main id="konten">
         <Hero />
-        <Mengapa />
-        <Personal />
-        <Business />
+        <Fitur />
+        <Payment />
+        <Api />
+        <Solusi />
         <Faq />
+        <Cta />
       </main>
-      <Tail />
-      <JsonLd data={FAQ.front} />
+      <Footer />
+      <JsonLd data={FAQ.business} />
       <Reveal />
     </div>
   )
