@@ -132,8 +132,9 @@ img{max-width:100%}
 @media (max-width:560px){.fx-grid{grid-template-columns:minmax(0,1fr)}.fx-cell h3{margin-top:24px}}
 .lg{position:relative}
 .lg[open]:not([data-closing]){background:transparent !important;border-color:transparent !important}
-.lg>summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px 0 24px;border-radius:999px;font-size:14px;font-weight:500;background:#E4F223;color:#1E4841;cursor:pointer}
-@media (hover:hover){.lg>summary:hover{background:#D6E41A}}
+.lg-btn,.lg>summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px 0 24px;border-radius:999px;font-size:14px;font-weight:500;background:#E4F223;color:#1E4841;cursor:pointer}
+@media (hover:hover){.lg-btn:hover,.lg>summary:hover{background:#D6E41A}}
+.lg-btn{padding:0 24px}
 .lg>summary svg{transition:transform .25s cubic-bezier(.4,0,.2,1)}
 .lg[open]>summary svg{transform:rotate(180deg)}
 .lg-panel{position:absolute;right:0;top:calc(100% + 10px);z-index:60;display:flex;flex-direction:column;width:min(320px,calc(100vw - 32px));padding:6px;border-radius:20px;border:1px solid #E5E6E6;background:#fff;color:#1E4841;box-shadow:0 12px 24px -16px rgba(30,72,65,.25)}
@@ -169,8 +170,8 @@ img{max-width:100%}
 html{scroll-padding-top:88px}
 @media (max-width:560px){.cd .ar{top:auto !important;bottom:24px !important}}
 
-.lg.lg-dark>summary{background:#1E4841;color:#fff}
-@media (hover:hover){.lg.lg-dark>summary:hover{background:#0E2723}}
+.lg-btn.lg-dark,.lg.lg-dark>summary{background:#1E4841;color:#fff}
+@media (hover:hover){.lg-btn.lg-dark:hover,.lg.lg-dark>summary:hover{background:#0E2723}}
 
 /* Kasbon hero on tablets/phones: phone sits under the text, cropped by the section edge */
 @media (max-width:900px){
